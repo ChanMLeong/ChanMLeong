@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Chan Man Leong 👋
 
-<!--
-**ChanMLeong/ChanMLeong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer moving into **cybersecurity** — focused on **application security** and **AI / LLM security**.
 
-Here are some ideas to get you started:
+- 🎓 Master of Cyber Security @ UKM (in progress)
+- 🛠️ Dev background (Python, Java, JavaScript, Spring Boot, Node.js) — now I break apps instead of just building them
+- 🔍 Currently: hands-on web security (PortSwigger / Burp Suite) + AI security (prompt injection, agentic & MCP)
+- ✍️ I document what I learn — writeups below
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 [LinkedIn](https://linkedin.com/in/chan-man-leong-677452249) · chanmanleong5@gmail.com
+
+### Featured
+- 🔗 **security-writeups** — web security lab & CTF writeups
+- 🔗 **ai-security-lab** — LLM / agent security experiments
